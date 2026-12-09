@@ -27,9 +27,9 @@ I'm passionate about Cybersecurity, Network Security, and Information Technology
 - Cybersecurity Fundamentals
 
 🚀 Currently Learning
-- Network Security
+- Security Operations(SOC)
 - Vulnerability Assessment
-- Security Analysis
+- Nwetwork Traffic Analysis
 - Practical Cybersecurity Projects
 
 🎯 Career Goal
