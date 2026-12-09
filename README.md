@@ -21,6 +21,8 @@ I'm passionate about Cybersecurity, Network Security, and Information Technology
 🛠️ Skills & Tools
 - Linux
 - Python
+- Wireshark
+- VirtualBox
 - Networking Fundamentals
 - Cybersecurity Fundamentals
 
